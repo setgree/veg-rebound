@@ -77,6 +77,14 @@ Rated at the end of the study, 1 = strongly disagree to 5 = strongly agree.
 | Debrief_VegLunch_Inclusive | Vegetarian/vegan lunches can be more inclusive of people with different dietary requirements (religious, allergy); do you agree with offering them for this reason? |
 | Debrief_VegLunch_Default | Some organisations offer vegetarian lunches as the default but allow people to opt out and request meat; do you agree with this approach? |
 
+### Meat intake before the study
+
+Asked in the end-of-study survey, after the questions about vegetarian catering.
+
+| Variable | Definition | Values |
+|---|---|---|
+| Debrief_changemeatintake_pre | "Before participating in this study were you trying to change your meat intake?" | 1 = Strongly decrease, 2 = Decrease somewhat, 3 = Neither decrease or increase, 4 = Increase somewhat, 5 = Strongly increase, 6 = N/A, I don't eat meat |
+
 ### Tracked meat intake
 
 From meals logged in the Fueld app or the 24-hour recall survey, reviewed by hand.
