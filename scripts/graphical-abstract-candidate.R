@@ -64,7 +64,7 @@ panel_design <- ggplot() +
             fontface = ifelse(design_boxes$fill == "grey92", "plain", "bold")) +
   scale_fill_identity() +
   coord_cartesian(xlim = c(0, 1), ylim = c(0, 1), expand = FALSE) +
-  labs(title = "Covert randomised trial", subtitle = "Single buffet lunch") +
+  labs(title = "Covert experiment", subtitle = "Each lunch session served one buffet") +
   theme_void(base_size = 13) +
   theme(plot.title    = element_text(face = "bold", size = 16, hjust = 0.5),
         plot.subtitle = element_text(size = 12, hjust = 0.5, colour = "grey25"))
