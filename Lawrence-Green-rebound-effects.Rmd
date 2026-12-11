@@ -458,7 +458,7 @@ Because meat consumption is right-skewed and contains many zeros, in our support
 All resulting SEs are substantively similar to those in the main text.
 
 All analyses were conducted in R version 4.5.2 [@Rlang], using functions drawn primarily from the tidyverse [@wickham2019] and rendered with R Markdown [@xie2018].
-All code and data are available at https://github.com/setgree/veg-rebound and at https://doi.org/10.5281/zenodo.25097340.
+All code and data are available at https://github.com/setgree/veg-rebound and at https://doi.org/10.5281/zenodo.25097339.
 
 ## Deviations from pre-analysis plan
 

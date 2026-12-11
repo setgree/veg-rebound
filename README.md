@@ -1,4 +1,4 @@
-This repository reproduces every quantitative claim, table and figure in Lawrence, N. S., Myers, E., Lowe, C., & Green, S. A. *No evidence of rebound effects or reactance after a meat-free buffet lunch* (manuscript submitted for publication). The study was pre-registered on AsPredicted (#200227). This repository is archived on Zenodo: https://doi.org/10.5281/zenodo.25097340.
+This repository reproduces every quantitative claim, table and figure in Lawrence, N. S., Myers, E., Lowe, C., & Green, S. A. *No evidence of rebound effects or reactance after a meat-free buffet lunch* (manuscript submitted for publication). The study was pre-registered on AsPredicted (#200227). This repository is archived on Zenodo: https://doi.org/10.5281/zenodo.25097339.
 
 ## Main files
   * `Lawrence-Green-rebound-effects.Rmd` is the paper and its Supplementary Materials. The end of the file holds a code-only supplement (standard errors clustered by lunch session, and BIC-approximated Bayes factors) that runs on every knit but does not print.
