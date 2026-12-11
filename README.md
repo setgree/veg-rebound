@@ -1,4 +1,4 @@
-This repository reproduces every quantitative claim, table and figure in Lawrence, N. S., Myers, E., Lowe, C., & Green, S. A. *No evidence of rebound effects after a meat-free buffet lunch* (manuscript in preparation). The study was pre-registered on AsPredicted (#200227).
+This repository reproduces every quantitative claim, table and figure in Lawrence, N. S., Myers, E., Lowe, C., & Green, S. A. *No evidence of rebound effects or reactance after a meat-free buffet lunch* (manuscript submitted for publication). The study was pre-registered on AsPredicted (#200227). This repository is archived on Zenodo: https://doi.org/10.5281/zenodo.25097340.
 
 ## Main files
   * `Lawrence-Green-rebound-effects.Rmd` is the paper and its Supplementary Materials. The end of the file holds a code-only supplement (standard errors clustered by lunch session, and BIC-approximated Bayes factors) that runs on every knit but does not print.
@@ -7,6 +7,8 @@ This repository reproduces every quantitative claim, table and figure in Lawrenc
   * `Lawrence-Green-rebound-effects.bib` holds the references, rendered with `references/apa.csl`.
   * `images/` holds the three static figures (recruitment flow, the two buffets, study procedure).
   * `run.sh` rebuilds the manuscript.
+  * `scripts/make-submission-files.R` builds the journal-submission files in `results/submission/`: the manuscript without figures, the Supplementary Materials as a separate document, and Figures 1-6 as image files. It uses `scripts/submission-split.lua`. Run it after `run.sh`.
+  * `scripts/graphical-abstract-candidate.R` draws a candidate graphical abstract.
 
 ## Data
   * `data/rebound-data.csv` is the de-identified participant-level data: one row per participant, the columns the analysis uses, and the lunch session each person attended. Study IDs are replaced by a sequential number.

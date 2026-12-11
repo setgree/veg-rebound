@@ -2,7 +2,9 @@
 title: "No evidence of rebound effects or reactance after a meat-free buffet lunch"
 author: "Natalia S Lawrence, Ella Myers, Cassandra Lowe and Seth Ariel Green"
 date: "`r Sys.Date()`"
-output: word_document
+output:
+  word_document:
+    number_sections: true
 bibliography: Lawrence-Green-rebound-effects.bib
 csl: references/apa.csl
 link-citations: true
@@ -456,7 +458,7 @@ Because meat consumption is right-skewed and contains many zeros, in our support
 All resulting SEs are substantively similar to those in the main text.
 
 All analyses were conducted in R version 4.5.2 [@Rlang], using functions drawn primarily from the tidyverse [@wickham2019] and rendered with R Markdown [@xie2018].
-All code and data are available at https://github.com/setgree/veg-rebound and at [INSERT ZENODO LINK].
+All code and data are available at https://github.com/setgree/veg-rebound and at https://doi.org/10.5281/zenodo.25097340.
 
 ## Deviations from pre-analysis plan
 
@@ -1231,18 +1233,18 @@ In conclusion, this study is the first to track real-world meat intake in meat-e
 
 **Declaration of generative AI and AI-assisted technologies:** During the preparation of this work the authors used Fable 5.1, Opus 5.5 and Microsoft Copilot for editing, ensuring computational reproducibility, checking facts and figures, finding relevant background literature, and coding. After using these tools, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article.
 
-# References
+# References {-}
 
 ::: {#refs}
 :::
 
 \newpage
 
-# Supplementary Materials
+# Supplementary Materials {-}
 
 None of the supplementary analyses were pre-registered.
 
-## Full Description of Lunch Buffets
+## Full Description of Lunch Buffets {-}
 
 
 The meat-free and the meat-inclusive lunch buffets were the same except for some of the sandwiches. The size of servings (e.g. platters and number of cakes) was adapted to the size of each buffet group (which varied between 7-20 people). Figure 2 (main text) shows an average buffet for 15 people. Both buffets contained: 1 sweet potato falafel platter (sweet potato falafels, spiced couscous, houmous, cucumber and tomatoes with creamy tahini dressing); 1 vegetable samosa platter (vegetable samosas, rocket, spiced couscous, mint yoghurt and mango chutney); a selection of small traybake cakes (Victoria sponge, lemon drizzle, carrot cake, chocolate brownie, cherry Bakewell tart) and a fruit platter (including apples, satsumas, bananas, pears, plums, grapes, pineapple, melon, blueberries and strawberries when in season).
@@ -1251,11 +1253,11 @@ Both buffets also included vegan sandwiches (spicy houmous and falafel, vegan pl
 
 Sandwiches were presented with small ingredient cards entitled "big meat lunch", "big vegetarian lunch", "vegan 3 head platter".
 
-## Human Review of Meat Content in Meals
+## Human Review of Meat Content in Meals {-}
 
 There were 5019 meal photographs and descriptions over the full study (days 1-8; note, this includes the final day that is not included in our analyses). Each meal was visually checked for the presence of meat and compared against the automated identification of meat-containing foods, and any incorrect or inaccurate entries were edited. Of the 961 meals that contained meat, 300 (31%) had not been automatically categorised as containing meat, so this label was manually added. In most cases (285, 95%) meat was included in the list of meal components in the Fueld record but this was not automatically "flagged" as meat in the dataset. Often this occurred when the meat had a less common name e.g., "chorizo". In 15 cases (5%) the Fueld record did not include meat, either because it was a small amount on top of a dish or because it could not be clearly seen (e.g. inside a sandwich, pasty or dumpling) and the participant had not manually edited the record to specify the filling. In these cases we contacted the participant to clarify the meal or in the case of buffet sandwiches we could usually identify them from the other visible sandwich ingredients. There were 63 meals (1.3% of the 5019) that had been incorrectly categorised as containing meat, so this label was manually edited. In most cases (47, 75%) this was due to a categorisation error affecting carrot cake (commonly eaten at the buffets) where all food categories, including meat, were incorrectly assigned in the dataset. In other cases (16, 25%) this was due to the Fueld app misidentifying foods as meat (e.g. identifying plant-based bacon at the vegetarian buffet as ham). This was manually corrected in the data file after reviewing photos and/or contacting participants.
 
-## Measure validation
+## Measure validation {-}
 
 ```{r supplement_setup}
 # Analysis frame for the convergent-validity supplement: the two self-reported
@@ -1346,9 +1348,9 @@ stopifnot(
 
 As a further check on the grams of meat estimated by Fueld AI, we selected a sample of `r nutri_n` meat-containing meals (out of `r nutri_meat_meals`) using a random number generator. One co-author (EM) is an experienced nutritionist who first examined the photos of these meals and then provided an independent estimate of their grams of meat using guideline portion sizes available in nutrition analysis software (Nutritics, https://www.nutritics.com/en/) and ingredient lists of branded or supermarket food products available online. The two (Fueld and nutritionist) estimates of meat weights were compared using a Pearson correlation coefficient (*r*) to quantify the strength of their linear association, and a two-way random-effects intraclass correlation coefficient for absolute agreement. In addition, a Bland-Altman analysis [@bland1986] plotted the difference between methods against their mean, and calculated the mean difference (bias) and the 95% limits of agreement (mean difference ± 1.96 *SD* of the differences). Agreement between the two methods was good (ICC(2,1) = `r fmt_bounded(nutri_icc)`), with a strong positive correlation (*r* = `r fmt_bounded(nutri_r)`). Bland-Altman analysis using Fueld - nutritionist estimates indicated a mean bias of `r sprintf("%.2f", nutri_bias)` g, with 95% limits of agreement ranging from `r sprintf("%.2f", nutri_loa[1])` g to `r sprintf("%.2f", nutri_loa[2])` g. A paired-samples *t*-test showed that the mean bias did not differ significantly from zero, *t*(`r nutri_n - 1`) = `r sprintf("%.2f", nutri_t)`, `r fmt_p(nutri_p)`, 95% CI [`r sprintf("%.2f", nutri_ci[1])`, `r sprintf("%.2f", nutri_ci[2])`].
 
-### Convergence of FFQ frequency and AI-tracked intake
+### Convergence of FFQ frequency and AI-tracked intake {-}
 
-#### Figure S1. Dose-response: AI grams across self-reported frequency
+#### Figure S1. Dose-response: AI grams across self-reported frequency {-}
 
 ```{r figureS1_doseresponse}
 fig_dr <- val |>
@@ -1380,11 +1382,11 @@ ggsave('./results/ffq-ai-validation-figure.png', p_dr,
 
 Figure S1. Boxes summarise AI-tracked grams per day at each self-reported frequency level; points are individual participants, coloured by tracking arm.
 
-## Robustness checks and exploratory analyses
+## Robustness checks and exploratory analyses {-}
 
 Overall, our primary results did not change meaningfully when covariate adjustments were omitted or if we included participants who do not eat meat.
 
-### Unadjusted treatment effects
+### Unadjusted treatment effects {-}
 
 ```{r h1_unadjusted, results='hide'}
 h1_continuous_unadj |> kable()
@@ -1400,7 +1402,7 @@ h2_perday_unadj |> kable()
 
 Unadjusted, the weekly estimates were somewhat larger in magnitude but in the same direction, with slightly less meat eaten in the meat-free than the meat-inclusive buffet group: `r format_result(h2_total_unadj, "vegetarian_buffet", "g")` total and `r format_result(h2_perday_unadj, "vegetarian_buffet", "g/day")` per day.
 
-### Full sample including non-meat-eaters
+### Full sample including non-meat-eaters {-}
 
 ```{r full_sample, results='hide'}
 dat_all_evening <- dat |> filter(!is.na(EveningMeat_g))    |> apply_sd_exclusion("EveningMeat_g")
@@ -1449,7 +1451,7 @@ ggsave('./results/figure-s3-catering-attitudes-full-sample.png', fig_s3,
 
 *Note.* Figure 6 replicated on the full sample who provided ratings (*n* = `r catering_n(dat)`).
 
-### Meat consumption totals inclusive of the initial meal
+### Meat consumption totals inclusive of the initial meal {-}
 
 ```{r buffet_inclusive, results='hide'}
 # Meat eaten at the introductory buffet itself (PreLunchMeat_g): grams of meat in sandwiches at the day-1 buffet, from
@@ -1486,7 +1488,7 @@ week_incl_meat <- week_incl_gm |> filter(vegetarian_buffet == 0)
 
 We also calculated the average treatment effect of the meat-free meal on meat consumption inclusive of the initial meal (0 g of buffet meat for the meat-free condition; *n* = `r n_buffet_unlogged` meat-inclusive participants without a logged buffet meal excluded). Counting the buffet, the meat-free group ate `r format_ci_value(day1_incl_free$mean, day1_incl_free$lo, day1_incl_free$hi, unit = "g", digits = 0)` of meat on the day of the buffet, compared with `r format_ci_value(day1_incl_meat$mean, day1_incl_meat$lo, day1_incl_meat$hi, unit = "g", digits = 0)` in the meat-inclusive group; the adjusted difference was `r format_result(h_day1_incl, "vegetarian_buffet", "g")`. Over the full study period (buffet, that evening, and days 2–7), the totals were `r format_ci_value(week_incl_free$mean, week_incl_free$lo, week_incl_free$hi, unit = "g", digits = 0)` versus `r format_ci_value(week_incl_meat$mean, week_incl_meat$lo, week_incl_meat$hi, unit = "g", digits = 0)`, an adjusted difference of `r format_result(h_week_incl, "vegetarian_buffet", "g")`. These results are consistent with our overall findings of no evidence of compensation effects and with the meat-free group consuming slightly less meat over the study period.
 
-### Buffet meat intake and later meat intake
+### Buffet meat intake and later meat intake {-}
 
 <!-- Within the meat-inclusive arm, does how much meat someone ate at the buffet predict
      how much they ate afterwards? The descriptive buffet numbers in the first paragraph
@@ -1511,7 +1513,7 @@ Among meat-eaters in the meat-inclusive condition, buffet meat intake did not pr
 
 <!-- Tables S2 and S3 are hand-coded open comments, entered as pandoc grid tables. -->
 
-### Open comments about the buffet lunches (Table S2) and vegetarian catering as standard (Table S3)
+### Open comments about the buffet lunches (Table S2) and vegetarian catering as standard (Table S3) {-}
 
 +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | **Meat-free buffet Positive** (N=14)                                                                                                                                                       | **Meat-inclusive buffet Positive** (N=14)                                                                                                                                                                |
