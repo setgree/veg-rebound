@@ -102,7 +102,7 @@ From meals logged in the Fueld app or the 24-hour recall survey, reviewed by han
 
 ## `lunch-sessions.csv`
 
-One row per lunch session: `session` (1-15), `session_label` (the session's date as recorded, some as Excel date serials), and `session_size` (everyone who attended, including the one attendee not matched to the survey data).
+One row per lunch session: `session` (1-15), `session_label` (the session's date as recorded, some as Excel date serials), and `session_size` (everyone who attended; one person in session 2 attended the lunch but provided no survey or Fueld data, so the sizes sum to 164 and `rebound-data.csv` has 163 rows).
 
 ## `meat-weight-validation.csv`
 
