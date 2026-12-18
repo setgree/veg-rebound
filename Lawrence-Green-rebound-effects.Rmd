@@ -361,7 +361,7 @@ Participants were asked to upload photos and descriptions of their lunch using t
 
 Participants were instructed to record all food consumed during and after the buffet lunch (day 1) and over the subsequent six days (days 2-7; see Figure 3), including liquid-based items like soups, smoothies and shakes, but excluding beverages such as water, fizzy drinks, tea or coffee.
 Individuals assigned to the 24-hour recall condition received a link to a daily survey via email at 6pm, where they uploaded photographs and descriptions of all meals and snacks consumed.
-Those assigned to the Fueld condition recorded their intake via the Fueld app (Fueld.ai Ltd), with data shared with the principal investigator.
+Those assigned to the Fueld condition recorded their intake via the Fueld app (Fueld AI Ltd), with data shared with the principal investigator.
 
 ### Post-study buffet and assessment
 
