@@ -11,7 +11,7 @@ One row per participant (N = 163), with the columns the analysis uses. Column na
 | Variable | Definition | Values |
 |---|---|---|
 | participant | Sequential participant number (not the study ID) | 1-163 |
-| session | Lunch session attended; buffet condition was assigned by session | 1-15 (one participant has no recorded session) |
+| session | Lunch session attended; buffet condition was assigned by session | 1-15 |
 | Filter 1 | Meat-eater indicator. The primary analyses use meat-eaters only | 1 = meat-eater (n = 133), 0 = non-meat-eater (n = 30) |
 | BuffetCondition | Buffet served at the introductory lunch | "Vegetarian" (meat-free, n = 85), "Mixed" (meat-inclusive, n = 78) |
 | FueldCondition | Food-tracking method | 1 = Fueld app (n = 82), 0 = 24-hour recall (n = 81) |
@@ -102,7 +102,7 @@ From meals logged in the Fueld app or the 24-hour recall survey, reviewed by han
 
 ## `lunch-sessions.csv`
 
-One row per lunch session: `session` (1-15), `session_label` (the session's date as recorded, some as Excel date serials), and `session_size` (everyone who attended; one person in session 2 attended the lunch but provided no survey or Fueld data, so the sizes sum to 164 and `rebound-data.csv` has 163 rows).
+One row per lunch session: `session` (1-15), `session_label` (the session's date as recorded, some as Excel date serials), and `session_size` (participants who attended and are in `rebound-data.csv`; the sizes sum to 163. One further person attended session 2 but provided no survey or Fueld data and is not counted).
 
 ## `meat-weight-validation.csv`
 
