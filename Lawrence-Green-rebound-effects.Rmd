@@ -1,6 +1,6 @@
 ---
 title: "No evidence of rebound effects or reactance after a meat-free buffet lunch"
-author: "Natalia S Lawrence, Ella Myers, Cassandra Lowe and Seth Ariel Green"
+author: "Natalia Sophie Lawrence^a^, Ella Myers^a^, Cassandra Lowe^a^ and Seth Ariel Green^b^"
 date: "`r Sys.Date()`"
 output:
   word_document:
@@ -155,6 +155,12 @@ inclusive_agree_pct   <- function(d) round(100 * mean(na.omit(d$Debrief_VegLunch
 att_inclusive_pct     <- inclusive_agree_pct(dat_meat)
 att_inclusive_pct_all <- inclusive_agree_pct(dat)
 ```
+
+^a^ Dept Psychology, University of Exeter, Washington-Singer Laboratories, Perry Road, Exeter, EX4 4QG, UK
+
+^b^ Quantitative Sciences Unit, Stanford University, 3180 Porter Drive, Palo Alto, CA 94304, USA
+
+Corresponding author: Natalia Lawrence (Natalia.Lawrence@exeter.ac.uk)
 
 Increasing the availability of vegetarian and vegan meals promotes healthier and more sustainable eating and is gaining prominence in hospitals, schools and workplaces. However, few studies have looked at what happens after the targeted eating occasion ('spillover' effects). We covertly assigned `r n_total` participants to either a meat-free or meat-inclusive buffet lunch and compared their later meat consumption and buffet acceptability. Analyses focused on the `r n_meat` meat-eaters. Participants recorded their food intake for one week using photos and text via either a 24-hour recall or an AI-assisted food-tracking app. Participants were informed the study aim was to compare food-tracking methods and were not told about the different buffets until the end, with lunches presented as an opportunity to practice their assigned food tracking. After one week, participants attended a second, identical buffet where they rated the acceptability of the lunch and of providing vegetarian food at work meetings for either environmental or inclusivity reasons. Participants attending the meat-free and meat-inclusive buffets ate similar amounts of meat over the rest of the day and during the following week. They gave similar ratings for how tasty, filling and varied the lunches were, with `r round(h4_tasty_agree$pct)`% rating taste positively. Most participants supported vegetarian catering at work meetings, with no differences between groups. There was significantly higher support for inclusivity framing (`r att_inclusive_pct`% approval) relative to environmental framing or offering vegetarian defaults with opt-outs. These findings suggest high acceptability of vegetarian catering at work meetings, with no evidence for later compensation by eating more meat.
 
