@@ -8,6 +8,7 @@ This repository reproduces every quantitative claim, table and figure in Lawrenc
   * `images/` holds the three static figures (recruitment flow, the two buffets, study procedure).
   * `run.sh` rebuilds the manuscript.
   * `scripts/make-submission-files.R` builds the journal-submission files in `results/submission/`: the manuscript without figures, the Supplementary Materials as a separate document, and Figures 1-6 as image files. It uses `scripts/submission-split.lua`. Run it after `run.sh`.
+  * `scripts/make-preprint.py` restyles the knitted docx as the preprint PDF in `results/preprint/` (styling only; needs python-docx and LibreOffice). Run it after `run.sh`.
   * `scripts/graphical-abstract-candidate.R` draws a candidate graphical abstract.
 
 ## Data
